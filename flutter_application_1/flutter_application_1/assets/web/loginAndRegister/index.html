@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Registro - Titan Gym</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="container" id="container">
+    
+    <!-- Formulario de Registro -->
+    <div class="form-container sign-up-container">
+      <form id="signUpForm" onsubmit="return false;">
+        <h1>Crear Cuenta</h1>
+        <input type="text" id="regName" placeholder="Nombre completo" required />
+        <input type="email" id="regEmail" placeholder="Correo electrónico" required />
+        <input type="password" id="regPassword" placeholder="Contraseña" required />
+        <button type="button" id="btnSignUp">Registrarse</button>
+        <div class="mobile-switch">¿Ya tienes una cuenta? <button type="button" class="switch-link" id="mobileSignIn">Iniciar Sesión</button></div>
+      </form>
+    </div>
+
+    <!-- Formulario de Login -->
+    <div class="form-container sign-in-container">
+      <form id="signInForm" onsubmit="return false;">
+        <h1>Iniciar Sesión</h1>
+        <input type="email" id="loginEmail" placeholder="Correo electrónico" required />
+        <input type="password" id="loginPassword" placeholder="Contraseña" required />
+        <a href="#" class="forgot-pass" id="forgotPass">¿Olvidaste tu contraseña?</a>
+        <button type="button" id="btnSignIn">Ingresar</button>
+        <div class="mobile-switch">¿No tienes una cuenta? <button type="button" class="switch-link" id="mobileSignUp">Registrarse</button></div>
+      </form>
+    </div>
+
+    <!-- Paneles Deslizantes -->
+    <div class="overlay-container">
+      <div class="overlay">
+        <div class="overlay-panel overlay-left">
+          <h1>¡Hola de nuevo!</h1>
+          <p>Para mantenerte conectado con nosotros, inicia sesión con tus datos personales</p>
+          <button class="ghost" id="signIn">Iniciar Sesión</button>
+        </div>
+        <div class="overlay-panel overlay-right">
+          <h1>¡Bienvenido!</h1>
+          <p>Ingresa tus datos personales y empieza tu viaje con nosotros</p>
+          <button class="ghost" id="signUp">Registrarse</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <!-- Modal de Alerta Personalizada -->
+  <div id="custom-alert" class="modal hidden">
+    <div class="modal-content">
+      <p id="alert-message">Por favor completa todos los campos.</p>
+      <button type="button" onclick="closeAlert()" class="modal-btn">OK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

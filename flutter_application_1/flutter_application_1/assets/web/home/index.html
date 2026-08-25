@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TITAN GYM — Entrena como un titán</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css_styles.css">
+
+  <!-- Meta -->
+  <meta name="description" content="TITAN GYM — Entrena con fuerza, disciplina y profesionalismo. Promociones y clases: Personal Trainer, Spinning, Yoga, Funcional, Musculación y Cardio.">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="TITAN GYM">
+        <span class="logo-mark">TITAN</span><span class="logo-text">G Y M</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Menú principal">
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#promotions">Promociones</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cta" class="btn btn-ghost">INSCRÍBETE AHORA</a>
+
+        <!-- Mobile menu button -->
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+          <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav overlay -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#promotions">Promociones</a></li>
+        <li><a href="#services">Servicios</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+      <button id="btnLogout" class="btn btn-primary mobile-cta">Cerrar Sesión</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO PRINCIPAL -->
+    <section id="hero" class="hero">
+      <div class="hero-bg" style="background-image: url('./img/GymLugar1.webp');"></div>
+      <div class="overlay"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">ENTRENA COMO UN TITÁN</p>
+        <h1 class="hero-title">TITAN GYM</h1>
+        <h2 class="hero-subtitle">ALCANZA TU MEJOR VERSIÓN</h2>
+        <p class="hero-desc">Disciplina, fuerza y transformación. Entrena con los mejores profesionales y programas diseñados para llevarte al límite.</p>
+
+        <div class="hero-buttons">
+          <a href="#services" class="btn btn-primary large">COMENZAR AHORA</a>
+          <a href="#promotions" class="btn btn-outline large">VER PLANES</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS (breve) -->
+    <section id="about" class="section about">
+      <div class="container grid-2 reverse-on-mobile">
+        <div class="about-media">
+          <div class="media-img" style="background-image: url('img/gym3.jpg');"></div>
+        </div>
+        <div class="about-content">
+          <h3 class="section-title small">NOSOTROS</h3>
+          <h2>Fuerza, técnica y profesionalismo</h2>
+          <p>En TITAN GYM nos enfocamos en resultados reales. Programas de entrenamiento individualizados, instalaciones profesionales y un equipo que te impulsa a superar tus límites.</p>
+          <a href="#services" class="btn btn-outline">CONOCE NUESTROS SERVICIOS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMOCIONES -->
+    <section id="promotions" class="section promotions">
+      <div class="container">
+        <h3 class="section-title">PROMOCIONES</h3>
+        <p class="section-lead">Ofertas especiales para nuevos miembros y planes destacados.</p>
+
+        <div class="promos-grid">
+          <!-- Promo 1 -->
+          <article class="promo-card" style="background-image: url('img/gym1.jpeg');">
+            <div class="card-overlay"></div>
+            <div class="promo-content">
+              <div class="promo-badge">50% OFF</div>
+              <h4>PARA NUEVOS MIEMBROS</h4>
+              <p>Comienza hoy con la mitad del precio en tu primer plan trimestral.</p>
+              <a href="#cta" class="btn btn-secondary">APROVECHAR OFERTA</a>
+            </div>
+          </article>
+
+          <!-- Promo 2 -->
+          <article class="promo-card" style="background-image: url('img/gym2.jpeg');">
+            <div class="card-overlay"></div>
+            <div class="promo-content">
+              <div class="promo-badge">15% OFF</div>
+              <h4>PLAN MENSUAL</h4>
+              <p>Descuento en todos los planes mensuales durante el primer mes.</p>
+              <a href="#cta" class="btn btn-secondary">APROVECHAR OFERTA</a>
+            </div>
+          </article>
+
+          <!-- Promo 3 -->
+          <article class="promo-card" style="background-image: url('img/gym4.jpeg');">
+            <div class="card-overlay"></div>
+            <div class="promo-content">
+              <div class="promo-badge">2X1</div>
+              <h4>PRIMER MES</h4>
+              <p>Trae a un amigo y ambos obtienen el primer mes con 2x1 en inscripciones.</p>
+              <a href="#cta" class="btn btn-secondary">APROVECHAR OFERTA</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUESTROS SERVICIOS -->
+    <section id="services" class="section services">
+      <div class="container">
+        <h3 class="section-title">NUESTROS SERVICIOS</h3>
+        <p class="section-lead">Variedad de clases y entrenamientos para todos los niveles.</p>
+
+        <div class="services-grid">
+          <!-- Service cards -->
+          <article class="service-card" style="background-image: url('img/treiner.png');">
+            <div class="service-overlay"></div>
+            <div class="service-info">
+              <h4>PERSONAL TRAINER</h4>
+              <p>Programas 1:1 con seguimiento profesional.</p>
+            </div>
+          </article>
+
+          <article class="service-card" style="background-image: url('img/spi.jpg');">
+            <div class="service-overlay"></div>
+            <div class="service-info">
+              <h4>SPINNING</h4>
+              <p>Clases intensas en grupo con música motivadora.</p>
+            </div>
+          </article>
+
+          <article class="service-card" style="background-image: url('img/yoga-3-1.jpg');">
+            <div class="service-overlay"></div>
+            <div class="service-info">
+              <h4>YOGA</h4>
+              <p>Clases de flexibilidad, respiración y recuperación.</p>
+            </div>
+          </article>
+
+          <article class="service-card" style="background-image: url('img/OIP.webp');">
+            <div class="service-overlay"></div>
+            <div class="service-info">
+              <h4>ENTRENAMIENTO FUNCIONAL</h4>
+              <p>Rutinas funcionales para fuerza y movilidad.</p>
+            </div>
+          </article>
+
+          <article class="service-card" style="background-image: url('img/entrenamiento-musculacion.avif');">
+            <div class="service-overlay"></div>
+            <div class="service-info">
+              <h4>MUSCULACIÓN</h4>
+              <p>Pesas y máquinas con programación avanzada.</p>
+            </div>
+          </article>
+
+          <article class="service-card" style="background-image: url('img/pexels-leonardho-1552242.jpg');">
+            <div class="service-overlay"></div>
+            <div class="service-info">
+              <h4>CARDIO</h4>
+              <p>Zonas de cardio con estaciones y entrenamientos HIIT.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONAL TRAINER (sección impactante) -->
+    <section class="section section-pt" aria-label="Personal Trainer">
+      <div class="pt-bg" style="background-image: url('img/Personal-Trainer.jpg');"></div>
+      <div class="overlay"></div>
+      <div class="container pt-content">
+        <h3 class="section-title small">PERSONAL TRAINER</h3>
+        <h2>ENTRENAMIENTO PERSONALIZADO</h2>
+        <p>Entrena acompañado por profesionales que te ayudarán a alcanzar tus objetivos.</p>
+        <a href="#services" class="btn btn-primary">CONOCER MÁS</a>
+      </div>
+    </section>
+
+    <!-- SPINNING -->
+    <section class="section section-spinning">
+      <div class="spinning-grid container">
+        <div class="spinning-media" style="background-image: url('img/spmc.jpg');"></div>
+        <div class="spinning-content">
+          <h3 class="section-title small">SPINNING</h3>
+          <h2>Clases intensas para mejorar resistencia</h2>
+          <p>Entrenadores certificados, música en vivo y sesiones diseñadas para quemar calorías y elevar tu rendimiento.</p>
+          <a href="#contact" class="btn btn-outline">VER HORARIOS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- YOGA (alternar posición) -->
+    <section class="section section-yoga">
+      <div class="yoga-grid container reverse-on-desktop">
+        <div class="yoga-content">
+          <h3 class="section-title small">YOGA</h3>
+          <h2>Equilibrio y recuperación</h2>
+          <p>Clases enfocadas en flexibilidad, respiración y bienestar mental para complementar tu entrenamiento.</p>
+          <a href="#contact" class="btn btn-outline">CONOCE LAS CLASES</a>
+        </div>
+        <div class="yoga-media" style="background-image: url('img/flexibilidad-y-estabilidad-1.jpg');"></div>
+      </div>
+    </section>
+
+    <!-- LLAMADO A LA ACCIÓN -->
+    <section id="cta" class="section cta">
+      <div class="cta-bg" style="background-image: url('img/GymLugar1.webp');"></div>
+      <div class="overlay"></div>
+      <div class="container cta-content">
+        <h2 class="cta-title">¿ESTÁS LISTO PARA CONVERTIRTE EN UN TITÁN?</h2>
+        <p class="cta-sub">Empieza hoy y transforma tu cuerpo y tu mente.</p>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="logo footer-logo"><span class="logo-mark">TITAN</span><span class="logo-txt">GYM</span></a>
+        <p>Centro de entrenamiento profesional. Fuerza, disciplina y resultados.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#promotions">Promociones</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p>Av. de la Fuerza 123</p>
+        <p>+1 (555) 123-4567</p>
+        <p>contacto@titangym.com</p>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram" class="social-link">IG</a>
+          <a href="#" aria-label="Facebook" class="social-link">FB</a>
+          <a href="#" aria-label="TikTok" class="social-link">TT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> TITAN GYM. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="js_script.js"></script>
+</body>
+</html>

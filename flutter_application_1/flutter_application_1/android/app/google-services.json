@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "698432912812",
+    "project_id": "titangym-2399d",
+    "storage_bucket": "titangym-2399d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:698432912812:android:958fa06c2822e54ac3ce09",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_FP0vF1YCDp1e7qkIl3gDylL-D9zAxoI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
